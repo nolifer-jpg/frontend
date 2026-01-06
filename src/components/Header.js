@@ -140,7 +140,7 @@ const Header = () => {
             </a>
             <Link
               to="/contact"
-              className="px-6 py-2.5 rounded-xl bg-black text-white text-sm font-medium hover:bg-gray-800 transition-all duration-200"
+              className="px-6 py-2.5 bg-[#00ea64] text-black font-bold text-sm rounded-lg hover:bg-[#00c354] transition-all duration-200"
             >
               Contact Us
             </Link>
